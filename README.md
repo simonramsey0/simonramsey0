@@ -7,7 +7,7 @@
 
 ## About Me
 
-**Education:** B.S. Computer Science with Mathematics @ Juniata College (Expected 2027)\
+**Education:** B.S. Computer Science with Mathematic & Data Science @ Juniata College (Expected 2027)\
 **Experieces:** Algorithms, Desktop Applications, Web Applications, Full Stack Development\
 **Favorite Language:** Python
 
