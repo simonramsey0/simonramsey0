@@ -1,18 +1,17 @@
 # Hi, I'm Simon
-<br />
 
-*“Computers are incredibly fast, accurate, and stupid. Human beings are incredibly slow, inaccurate, and brilliant. Together they are powerful beyond imagination.”*\
-**Albert Einstein**
+<div align="center">
+<q><i>Computers are incredibly fast, accurate, and stupid. Human beings are incredibly slow, inaccurate, and brilliant. Together they are powerful beyond imagination.</q>
+<footer>- <cite><b>Albert Einstein</i></b></cite></footer>
+</div>
 
 ## About Me
-<br />
 
 **Education:** B.S. Computer Science with Mathematics @ Juniata College (Expected 2027)\
 **Experieces:** Algorithms, Desktop Applications, Web Applications, Full Stack Development\
 **Favorite Language:** Python
 
 ## Languages, Frameworks, and Tools
-<br />
 
 <div align="center">
     <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
@@ -33,10 +32,4 @@
     <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" />
     <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" />
     <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" />
-</div>
-
-## Stats
-<br />
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simonramsey0&layout=compact&theme=dark" alt="Top Languages"/>
 </div>
